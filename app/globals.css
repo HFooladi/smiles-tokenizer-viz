@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 250, 250, 250;
+  --background-end-rgb: 255, 255, 255;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+    to bottom,
+    rgb(var(--background-start-rgb)),
+    rgb(var(--background-end-rgb))
+  );
+  min-height: 100vh;
+}
+
+/* Token colors - a vibrant palette for distinguishing tokens */
+.token-0 { background-color: #FF6B6B; color: white; }
+.token-1 { background-color: #4ECDC4; color: white; }
+.token-2 { background-color: #45B7D1; color: white; }
+.token-3 { background-color: #96CEB4; color: white; }
+.token-4 { background-color: #FFEAA7; color: #333; }
+.token-5 { background-color: #DDA0DD; color: white; }
+.token-6 { background-color: #98D8C8; color: #333; }
+.token-7 { background-color: #F7DC6F; color: #333; }
+.token-8 { background-color: #BB8FCE; color: white; }
+.token-9 { background-color: #85C1E9; color: white; }
+.token-10 { background-color: #F8B500; color: white; }
+.token-11 { background-color: #00CED1; color: white; }
+.token-12 { background-color: #FF7F50; color: white; }
+.token-13 { background-color: #9370DB; color: white; }
+.token-14 { background-color: #20B2AA; color: white; }
+.token-15 { background-color: #FF69B4; color: white; }
